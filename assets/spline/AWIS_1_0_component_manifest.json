@@ -1,0 +1,218 @@
+[
+    {
+        "name": "AWIS_Outer_Layer",
+        "base_component": "AWIS_Outer_Layer",
+        "view": "Exploded",
+        "label": "Outer Film",
+        "status": "structural",
+        "function": "Protective flexible outer film."
+    },
+    {
+        "name": "AWIS_Absorbent_Pad",
+        "base_component": "AWIS_Absorbent_Pad",
+        "view": "Exploded",
+        "label": "Absorbent Pad",
+        "status": "structural",
+        "function": "Removable central absorbent pad."
+    },
+    {
+        "name": "AWIS_Wound_Contact_Layer",
+        "base_component": "AWIS_Wound_Contact_Layer",
+        "view": "Exploded",
+        "label": "Contact Layer",
+        "status": "structural",
+        "function": "Thin wound-contact interface beneath the pad."
+    },
+    {
+        "name": "AWIS_Sensor_Layer",
+        "base_component": "AWIS_Sensor_Layer",
+        "view": "Exploded",
+        "label": "Sensor Layer",
+        "status": "structural",
+        "function": "Flexible substrate carrying the sensing elements and traces."
+    },
+    {
+        "name": "AWIS_Temperature_Sensor",
+        "base_component": "AWIS_Temperature_Sensor",
+        "view": "Exploded",
+        "label": "Temperature",
+        "status": "conceptual_sensor",
+        "function": "Conceptual temperature sensing element."
+    },
+    {
+        "name": "AWIS_Moisture_Sensor",
+        "base_component": "AWIS_Moisture_Sensor",
+        "view": "Exploded",
+        "label": "Moisture",
+        "status": "conceptual_sensor",
+        "function": "Planned moisture/saturation sensing element. Output not validated; not an RH or WVF measurement."
+    },
+    {
+        "name": "AWIS_pH_Sensor",
+        "base_component": "AWIS_pH_Sensor",
+        "view": "Exploded",
+        "label": "pH",
+        "status": "conceptual_sensor",
+        "function": "Conceptual pH sensing element."
+    },
+    {
+        "name": "AWIS_VOC_Sensor",
+        "base_component": "AWIS_VOC_Sensor",
+        "view": "Exploded",
+        "label": "VOC",
+        "status": "conceptual_sensor",
+        "function": "Conceptual VOC sensing element (no hardware model implied)."
+    },
+    {
+        "name": "AWIS_Conductive_Traces",
+        "base_component": "AWIS_Conductive_Traces",
+        "view": "Exploded",
+        "label": "Traces",
+        "status": "structural",
+        "function": "Flexible conductive pathways from the four sensing elements to the pod interface."
+    },
+    {
+        "name": "AWIS_Drug_Delivery_Reserved",
+        "base_component": "AWIS_Drug_Delivery_Reserved",
+        "view": "Exploded",
+        "label": "Reserved (future)",
+        "status": "future_placeholder",
+        "function": "Empty placeholder for possible future research. No mechanism modelled."
+    },
+    {
+        "name": "AWIS_Electronics_Pod",
+        "base_component": "AWIS_Electronics_Pod",
+        "view": "Exploded",
+        "label": "Electronics Pod",
+        "status": "reusable_module",
+        "function": "Reusable electronics module at the dressing edge (no internals modelled)."
+    },
+    {
+        "name": "AWIS_Water_Vapor_Flux_Channel",
+        "base_component": "AWIS_Water_Vapor_Flux_Channel",
+        "view": "Exploded",
+        "label": "WVF channel (data)",
+        "status": "research_data_channel",
+        "function": "Represents the WVF signal used in the research-data simulator. Not a physical sensor in the current design; not RH."
+    },
+    {
+        "name": "AWIS_Forearm_OnBody",
+        "base_component": "AWIS_Forearm",
+        "view": "OnBody",
+        "label": "Forearm",
+        "status": "context_anatomy",
+        "function": "Illustrative forearm for on-body context."
+    },
+    {
+        "name": "AWIS_Wound_OnBody",
+        "base_component": "AWIS_Wound",
+        "view": "OnBody",
+        "label": "Wound",
+        "status": "context_anatomy",
+        "function": "Illustrative superficial abrasion. Not patient data."
+    },
+    {
+        "name": "AWIS_Outer_Layer_OnBody",
+        "base_component": "AWIS_Outer_Layer",
+        "view": "OnBody",
+        "label": "Outer Film",
+        "status": "structural",
+        "function": "Protective flexible outer film."
+    },
+    {
+        "name": "AWIS_Absorbent_Pad_OnBody",
+        "base_component": "AWIS_Absorbent_Pad",
+        "view": "OnBody",
+        "label": "Absorbent Pad",
+        "status": "structural",
+        "function": "Removable central absorbent pad."
+    },
+    {
+        "name": "AWIS_Wound_Contact_Layer_OnBody",
+        "base_component": "AWIS_Wound_Contact_Layer",
+        "view": "OnBody",
+        "label": "Contact Layer",
+        "status": "structural",
+        "function": "Thin wound-contact interface beneath the pad."
+    },
+    {
+        "name": "AWIS_Sensor_Layer_OnBody",
+        "base_component": "AWIS_Sensor_Layer",
+        "view": "OnBody",
+        "label": "Sensor Layer",
+        "status": "structural",
+        "function": "Flexible substrate carrying the sensing elements and traces."
+    },
+    {
+        "name": "AWIS_Temperature_Sensor_OnBody",
+        "base_component": "AWIS_Temperature_Sensor",
+        "view": "OnBody",
+        "label": "Temperature",
+        "status": "conceptual_sensor",
+        "function": "Conceptual temperature sensing element."
+    },
+    {
+        "name": "AWIS_Moisture_Sensor_OnBody",
+        "base_component": "AWIS_Moisture_Sensor",
+        "view": "OnBody",
+        "label": "Moisture",
+        "status": "conceptual_sensor",
+        "function": "Planned moisture/saturation sensing element. Output not validated; not an RH or WVF measurement."
+    },
+    {
+        "name": "AWIS_pH_Sensor_OnBody",
+        "base_component": "AWIS_pH_Sensor",
+        "view": "OnBody",
+        "label": "pH",
+        "status": "conceptual_sensor",
+        "function": "Conceptual pH sensing element."
+    },
+    {
+        "name": "AWIS_VOC_Sensor_OnBody",
+        "base_component": "AWIS_VOC_Sensor",
+        "view": "OnBody",
+        "label": "VOC",
+        "status": "conceptual_sensor",
+        "function": "Conceptual VOC sensing element (no hardware model implied)."
+    },
+    {
+        "name": "AWIS_Conductive_Traces_OnBody",
+        "base_component": "AWIS_Conductive_Traces",
+        "view": "OnBody",
+        "label": "Traces",
+        "status": "structural",
+        "function": "Flexible conductive pathways from the four sensing elements to the pod interface."
+    },
+    {
+        "name": "AWIS_Drug_Delivery_Reserved_OnBody",
+        "base_component": "AWIS_Drug_Delivery_Reserved",
+        "view": "OnBody",
+        "label": "Reserved (future)",
+        "status": "future_placeholder",
+        "function": "Empty placeholder for possible future research. No mechanism modelled."
+    },
+    {
+        "name": "AWIS_Electronics_Pod_OnBody",
+        "base_component": "AWIS_Electronics_Pod",
+        "view": "OnBody",
+        "label": "Electronics Pod",
+        "status": "reusable_module",
+        "function": "Reusable electronics module at the dressing edge (no internals modelled)."
+    },
+    {
+        "name": "AWIS_Forearm_WoundView",
+        "base_component": "AWIS_Forearm",
+        "view": "Removed",
+        "label": "Forearm",
+        "status": "context_anatomy",
+        "function": "Illustrative forearm for on-body context."
+    },
+    {
+        "name": "AWIS_Wound_WoundView",
+        "base_component": "AWIS_Wound",
+        "view": "Removed",
+        "label": "Wound",
+        "status": "context_anatomy",
+        "function": "Illustrative superficial abrasion. Not patient data."
+    }
+]

@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Raw datasets and source materials
+data/raw/
+
+# PETAL image dataset and MATLAB artifacts
+data/processed/petal/
+
+# Archives and large binary datasets
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+*.h5
+*.hdf5
+*.mat
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Frontend generated files
+node_modules/
+dist/
+.vercel/
+
+# Research datasets (kept locally; redistribution not verified)
+data/raw/
+data/processed/
+
+# Frontend generated files
+node_modules/
+dist/
+.vercel/
+
+# Research datasets
+data/raw/
+data/processed/
