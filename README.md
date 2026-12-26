@@ -125,15 +125,17 @@ z = \frac{x - \mu_{\text{train}}}{\sigma_{\text{train}}}
 Where:
 
 - `x` represents the input feature.
-- `\mu_{\text{train}}` represents the training-set mean.
-- `\sigma_{\text{train}}` represents the training-set standard deviation.
+- `mu_train` represents the training-set mean.
+- `sigma_train` represents the training-set standard deviation.
 
 ### Classification
 
 Each signal uses an independent Logistic Regression classifier.
 
+The predicted probability is calculated using the logistic function:
+
 ```math
-P(y=1\mid z) = \frac{1}{1+e^{-(w^Tz+b)}}
+P(y=1|z) = 1 / (1 + e^(-(w^T z + b)))
 ```
 
 Where:
@@ -141,7 +143,7 @@ Where:
 - `z` represents the standardized input features.
 - `w` represents the model coefficients.
 - `b` represents the intercept.
-- `P(y=1\mid z)` represents the predicted probability of the infected class.
+- `P(y=1|z)` represents the predicted probability of the infected class.
 
 The model produces probability outputs for the control and infected reference classes.
 
