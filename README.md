@@ -115,33 +115,26 @@ The working dataset contains:
 VOC and WVF are treated as separate experimental pathways. Their records are not assumed to represent confirmed paired measurements from the same animals.
 
 ### Preprocessing
-
 The machine learning pipelines use feature standardization before classification.
 
 The standardization process is represented as:
 
-\[
-z = \frac{x-\mu_{\text{train}}}{\sigma_{\text{train}}}
-\]
+[ z = \frac{x-\mu_{\text{train}}}{\sigma_{\text{train}}} ]
 
 Where:
 
-- \(x\) represents the input feature.
-- \(\mu_{\text{train}}\) represents the training-set mean.
-- \(\sigma_{\text{train}}\) represents the training-set standard deviation.
+(x) represents the input feature.
+(\mu_{\text{train}}) represents the training-set mean.
+(\sigma_{\text{train}}) represents the training-set standard deviation.
 
 ### Classification
-
 Each signal uses an independent Logistic Regression classifier:
 
-\[
-P(y=1\mid z)=
-\frac{1}{1+e^{-(w^Tz+b)}}
-\]
+[ P(y=1\mid z)= \frac{1}{1+e^{-(w^Tz+b)}} ]
 
 The model produces probability outputs for the control and infected reference classes.
 
-The current inference API accepts **normalized Day 3 signal values**, rather than raw readings from physical AWIS sensors.
+The current inference API accepts normalized Day 3 signal values, rather than raw readings from physical AWIS sensors.
 
 ### Evaluation
 
